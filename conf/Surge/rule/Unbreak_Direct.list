@@ -1,6 +1,11 @@
 # NAME: Unbreak Direct
-# UPDATED: 2026-10-09
+# UPDATED: 2026-12-14
 
+# Paseo
+DOMAIN,paseo.vexcs.com
+# Tailscale
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
 # 企业微信
 DOMAIN-SUFFIX,wecom.qq.com
 DOMAIN-SUFFIX,weixin.qq.com
